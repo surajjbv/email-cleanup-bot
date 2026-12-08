@@ -19,6 +19,6 @@
   "license": "MIT",
   "main": "bot.js",
   "devDependencies": {
-    "@biomejs/biome": "2.5.15"
+    "@biomejs/biome": "2.6.8"
   }
 }
